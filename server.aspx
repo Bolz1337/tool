@@ -5,7 +5,7 @@
 <%@ Import Namespace="System.Web" %>
 
 <script runat="server">
-    string key = "KEY_LORD"; 
+    string key = "LojinLord"; 
     string cwd = "";
     string msg = "";
     string output = "";
